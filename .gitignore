@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+/output/
+/urls.txt
+# Local development helpers and private-machine fixtures
+/build.sh
+/run.sh
+/testdata/
+/tests/verify_real.py

@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!requirements.txt
+!export_plugin_images.py
+!tests/
+!tests/test_export.py
